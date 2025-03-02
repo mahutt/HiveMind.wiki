@@ -14,7 +14,7 @@ powershell -c "irm bun.sh/install.ps1|iex" # Windows
 
 Before installing dependencies and running the app, we must ensure that PostgreSQL database called `rag_db` is set up locally, and that environment variables are properly set.
 
-## Postgres Database Setup
+## PostgreSQL Database Setup
 
 (On MacOS, assuming Brew is installed)
 
