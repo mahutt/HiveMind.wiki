@@ -59,7 +59,7 @@ bun install
 bun run start
 ```
 
-2. In a separate terminal, run the following commands to test the server, setup/populate an example embeddings table, and query the example table like you would in a RAG application, respectively.
+2. In a separate terminal, run the following commands to test your setup and to run the example RAG program.
 
 To test that the server is responsive:
 ```
