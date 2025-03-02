@@ -12,7 +12,7 @@ powershell -c "irm bun.sh/install.ps1|iex" # Windows
 
 2. Clone the HiveMind repository
 
-Before installing dependencies and running the app, we must ensure that PostgreSQL database called `rag_db` is set up locally, and that environment variables are properly set.
+Before installing dependencies and running the app, we must ensure that a PostgreSQL database called `rag_db` is set up locally, and that environment variables are properly set.
 
 ## PostgreSQL Database Setup
 
