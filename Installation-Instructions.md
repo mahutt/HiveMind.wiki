@@ -1,4 +1,4 @@
-## Installing Bun & Repo Setup
+## Bun
 
 1. Install Bun by running one of the following commands:
 
@@ -10,11 +10,9 @@ curl -fsSL https://bun.sh/install | bash # macOS, Linux, or WSL
 powershell -c "irm bun.sh/install.ps1|iex" # Windows
 ```
 
-2. Clone the HiveMind repository
+Before cloning, installing dependencies, and running the app, we must ensure that a PostgreSQL database called `rag_db` is set up locally, and that environment variables are properly set.
 
-Before installing dependencies and running the app, we must ensure that a PostgreSQL database called `rag_db` is set up locally, and that environment variables are properly set.
-
-## PostgreSQL Database Setup
+## PostgreSQL
 
 (On MacOS, assuming Brew is installed)
 
@@ -55,13 +53,15 @@ OPENAI_API_KEY=<your-key-here>
 
 ## Tying Everything Together
 
-1. At the root of the repository, run the following commands
+1. Clone the repository
+
+2. At the root of the repository, run the following commands
 ```
 bun install
 bun run start
 ```
 
-2. In a separate terminal, run the following commands to test your setup and to run the example RAG program.
+3. In a separate terminal, run the following commands to test your setup and to run the example RAG program.
 
 To test that the server is responsive:
 ```
