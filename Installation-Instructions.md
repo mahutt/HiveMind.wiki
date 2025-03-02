@@ -77,5 +77,5 @@ To ask a question about Hayao Miyazaki and to see from what context (embedding) 
 ```
 curl -X POST http://localhost:3000/query \
   -H "Content-Type: application/json" \
-  -d '{"query":"In what year did Miyazaki began writing a manga called Kaze Tachinu"}'
+  -d '{"query":"In what year did Miyazaki begin writing a manga called Kaze Tachinu?"}'
 ```
