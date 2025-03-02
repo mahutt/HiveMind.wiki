@@ -21,6 +21,7 @@ Before installing dependencies and running the app, we must ensure that a Postgr
 1. Run the following commands to install & run the Postgres service:
 ```
 brew install postgresql # install PostgreSQL
+brew install pgvector
 brew services start postgresql # start the PostgreSQL service
 ```
 
@@ -31,9 +32,10 @@ CREATE DATABASE rag_db;
 \q
 ```
 
-3. Verify that you can interact with this new database from the command line:
+3. Connect to this new database and enable the `pgvector` extension within it:
 ```
 psql rag_db
+CREATE EXTENSION vector;
 \q
 ```
 
