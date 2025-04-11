@@ -1,5 +1,3 @@
-# HiveMind Setup Instructions
-
 Start by cloning this repository, and then follow the steps below.
 
 ## Bun
