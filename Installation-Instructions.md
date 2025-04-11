@@ -1,3 +1,7 @@
+# HiveMind Setup Instructions
+
+Start by cloning this repository, and then follow the steps below.
+
 ## Bun
 
 1. Install Bun by running one of the following commands:
@@ -37,45 +41,31 @@ CREATE EXTENSION vector;
 \q
 ```
 
-4. Add the following key-value pair to your repo's `.env`:
+4. Add the following key-value pair to an `.env` located at `packages/server/.env`:
 ```
 PG_CONNECTION_STRING=postgresql+asyncpg://localhost:5432/rag_db
 ```
-If you do not yet have a `.env` file, simply create one at the root of the repository.
 
 ## OpenAI
 
 1. Retrieve an API key from the [OpenAI developer platform](http://platform.openai.com/).
-2. Insert your key into the repo's `.env` file as follows:
+2. Insert your key into the repo's backend `.env` file located at `packages/server/.env` as follows:
 ```
 OPENAI_API_KEY=<your-key-here>
 ```
 
-## Tying Everything Together
+> ⚠️ Please make sure you have sufficient funds in your OpenAI account.
 
-1. Clone the repository
+## Installing Dependencies
+
+1. Navigate to the cloned repository
 
 2. At the root of the repository, run the following commands
 ```
 bun install
-bun run start
 ```
 
-3. In a separate terminal, run the following commands to test your setup and to run the example RAG program.
-
-To test that the server is responsive:
-```
-curl -X GET http://localhost:3000
-```
-
-To create a `vectors` table and to populate it with chunks from `assets/hayao-miyazaki-chunks.json` (automatically embedded using OpenAI's embeddings API):
-```
-curl -X POST http://localhost:3000/setup
-```
-
-To ask a question about Hayao Miyazaki and to see from what context (embedding) the answer came from:
-```
-curl -X POST http://localhost:3000/query \
-  -H "Content-Type: application/json" \
-  -d '{"query":"In what year did Miyazaki begin writing a manga called Kaze Tachinu?"}'
-```
+3. To populate the database with some basic amount of data for testing purposes, navigate to `packages/server/` and run `bun src/functions.ts`.
+4. Once the data population procedure is complete, run `bun run dev` (again in the `packages/server/` directory).
+5. In a separate terminal, navigate to `packages/client/` and run `bun run dev`.
+6. You can now access the application in your browser at `http://localhost:5173/`.
